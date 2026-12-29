@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-11)
+## Unreleased (2026-12-29)
 
 <section class="commits">
 
@@ -12,6 +12,7 @@
 
 <details>
 
+-   [`ce72c99`](https://github.com/stdlib-js/stdlib/commit/ce72c99111a353720f4a9e5e3fa21a8b675e6cb1) - **refactor:** use `constants/float64/nan` in `stats/base/dists/bradford/skewness` [(#18012)](https://github.com/stdlib-js/stdlib/pull/18012) _(by Raj Prakash)_
 -   [`ee0f8b8`](https://github.com/stdlib-js/stdlib/commit/ee0f8b81c2f2a317660ec9b8296516037cc66e3d) - **docs:** update Markdown equation elements _(by stdlib-bot)_
 -   [`ea33a97`](https://github.com/stdlib-js/stdlib/commit/ea33a97f17b445e4671c3e30c3680e81e411dc8f) - **docs:** update Markdown equation elements _(by stdlib-bot)_
 -   [`dc56a79`](https://github.com/stdlib-js/stdlib/commit/dc56a7995edf69ba19eb1c83c45a16efebee205b) - **docs:** update Markdown equation SVGs _(by stdlib-bot)_
@@ -30,11 +31,12 @@
 
 ### Contributors
 
-A total of 4 people contributed to this release. Thank you to the following contributors:
+A total of 5 people contributed to this release. Thank you to the following contributors:
 
 -   Aryan kumar
 -   Athan Reines
 -   Philipp Burckhardt
+-   Raj Prakash
 -   Vishal Gaikwad
 
 </section>
